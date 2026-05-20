@@ -32,6 +32,7 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
 
 # typescript
 *.tsbuildinfo
@@ -39,3 +40,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Firebase sensitive configs
+google-services.json
+my-chat-app-54d96-firebase-adminsdk-fbsvc-d77bce1d33.json
