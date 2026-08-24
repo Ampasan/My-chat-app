@@ -1,11 +1,5 @@
 # My Chat App
 
-## Informasi Mahasiswa
-
-- Nama : Naufal Rakan Ramadhan
-- NIM : 2410501042
-- Kelas : B
-
 ## Deskripsi Aplikasi
 
 My Chat App adalah aplikasi mobile React Native berbasis Expo yang memungkinkan pengguna untuk terhubung, mengobrol, dan mengelola daftar tugas harian. Aplikasi ini menggunakan Firebase untuk otentikasi, database real-time, dan penyimpanan file sehingga pengguna dapat mendaftar, masuk, mengunggah foto profil, serta melakukan percakapan dan manajemen todo secara langsung.
